@@ -11,7 +11,7 @@
 
 2. Felipe Fava gerou um arquivo .mat com sinais de Pressão, Volume e Deslocamento do êmbolo em duas condições distintas de resistência de vias aéreas no pulmão mecânico; análise destes dados serão feitas amanhã. Isso é importante pois define a relação Curso-do-Êmbolo x Volume-Expulso em 20 ciclos respiratórios por minuto que será usado nos algoritmos de controle.
 
-3. Eli Mendes Junior e Raul González geraram uma tabela de Voltas-do-Fuso x Volume-Expulso em condição estática. Isso foi feito com o Ambu sendo preenchido com água e em certos números de voltas a água expulsa foi medida numa proveta graduada.
+3. Eli Mendes Lopes e Raul González geraram uma tabela de Voltas-do-Fuso x Volume-Expulso em condição estática. Isso foi feito com o Ambu sendo preenchido com água e em certos números de voltas a água expulsa foi medida numa proveta graduada.
 
 | Voltas  |  mL  |
 | ------- | ------- |
