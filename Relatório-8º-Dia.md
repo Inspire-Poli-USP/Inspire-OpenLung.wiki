@@ -1,4 +1,4 @@
-28 de Março de 2020, atividas realizadas no Laboratório de Engenharia Biomédica
+28 de Março de 2020, atividas realizadas no Laboratório de Engenharia Biomédica da Poli-USP
 
 ### Objetivos
 * Reproduzir com precisão o formato da curva de pulsos de pressão num sistema de malha aberta.
