@@ -6,3 +6,8 @@
 
 ### Resultados
 1. 
+
+[![Vídeo dos vazamentos](https://github.com/Inspire-Poli-USP/Inspire-OpenLung/blob/master/images/Vazamentos.png)](https://youtu.be/mwwxAkmB0J0)
+
+[![Vídeo da nova curva pós resolver vazamentos](https://github.com/Inspire-Poli-USP/Inspire-OpenLung/blob/master/images/nova%20curva%20sem%20ru%C3%ADdo.png)](https://youtu.be/wBdhm9nBC6w)
+
