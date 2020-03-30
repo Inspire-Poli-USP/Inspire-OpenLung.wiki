@@ -1,3 +1,5 @@
+28 de Março de 2020, atividas realizadas no Laboratório de Engenharia Biomédica
+
 ### Objetivos
 * Reproduzir com precisão o formato da curva de pulsos de pressão num sistema de malha aberta.
 * Produzir dados relacionando volume deslocado pelo êmbolo e passos do motor.
