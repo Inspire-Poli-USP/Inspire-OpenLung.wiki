@@ -1,5 +1,5 @@
 ### Objetivos
-* Reproduzir com precisão o formato da curva de pulsos de pressão.
+* Reproduzir com precisão o formato da curva de pulsos de pressão num sistema de malha aberta.
 * Produzir dados relacionando volume deslocado pelo êmbolo e passos do motor.
 
 ### Resultados
