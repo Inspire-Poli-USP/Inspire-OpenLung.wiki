@@ -7,7 +7,7 @@ Seja bem vindo à wiki do projeto Inspire Poli-USP!
 
 Essa wiki é a principal fonte de informações técnicas voltadas a **desenvolvedores** trabalhando ou contribuindo no projeto. Se essa é a primeira vez que você ouve sobre o Inspire OpenLung da Poli-USP, recomendamos começar pelo [site oficial do projeto](https://www.poli.usp.br/inspire).
 
-Aqui é local de registro do "diário de bordo" do projeto, organizado por páginas contendo informações sobre o desenvolvimento ao longo dos dias. Estamos correndo contra o tempo, mas vamos tentar deixar esta wiki atualizada o melhor que pudermos.
+Aqui é o local de registro do "diário de bordo" do projeto, organizado por páginas contendo informações sobre o desenvolvimento ao longo dos dias. Estamos correndo contra o tempo, mas vamos tentar deixar esta wiki atualizada o melhor que pudermos.
 Você pode selecionar qualquer uma das páginas através do menu à direita.
 
 ## Questões ou precisando de ajuda?
