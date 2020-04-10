@@ -1,5 +1,3 @@
-# Regulamentação
-
 Esta página contém informações sobre a regulamentação necessária para um respirador feito com o projeto deste repositório ser devidamente usado em pacientes com COVID-19 numa situação emergencial.
 
 As informações aqui são a síntese da discussão em aberto no [Issue nº 14](https://github.com/Inspire-Poli-USP/Inspire-OpenLung/issues/14) deste projeto e serão atualizadas conforme evolução dos acontecimentos.
