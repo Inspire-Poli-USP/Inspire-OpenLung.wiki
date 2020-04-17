@@ -32,6 +32,7 @@ Desenvolvemos uma solução que ainda pode melhorar, então por isso **essa ques
   - Ter uma resolução de controle de no mínimo 1 cmH2O - ou seja, podendo ter valores de 5,6,7,8 ..., 13, 14, 15 cmH2O;
   - Ter precisão nos valores configurados - ou seja, por exemplo: selecionar uma pressão de 7 cmH2O deve manter uma medida de pressão **real** de 7 cmH20;
   - Ter uma velocidade de mudança de valores de pressão de no mínimo 1 cmH2O por segundo;
+  - Capaz permitir uma vazão de até 600 mL por segundo
   - Garantir a performance de controle ao longo do tempo - ou seja: a exemplo da a válvula que estamos usando, o valor de pressão PEEP selecionado não pode mudar de valor depois de 30 min de uso;
   - Usar materiais baratos e acessíveis - por exemplo: peças automotivas;
   - Não violar propriedade intelectual existente.
